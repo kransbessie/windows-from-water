@@ -1,0 +1,12 @@
+p28-6-4 tones=28.0:1.6106,35:1.6540 cup=0.035 meniscus=0.0002 box=0.076 n=128 dt=0.0010204 noise=2e-4 seconds=16 every=20 stop=0.13
+p28-6-5 tones=28.0:1.6106,35:2.0675 cup=0.035 meniscus=0.0002 box=0.076 n=128 dt=0.0010204 noise=2e-4 seconds=16 every=20 stop=0.13
+p28-7-4 tones=28.0:1.8790,35:1.6540 cup=0.035 meniscus=0.0002 box=0.076 n=128 dt=0.0010204 noise=2e-4 seconds=16 every=20 stop=0.13
+p28-7-5 tones=28.0:1.8790,35:2.0675 cup=0.035 meniscus=0.0002 box=0.076 n=128 dt=0.0010204 noise=2e-4 seconds=16 every=20 stop=0.13
+p28-8-4 tones=28.0:2.1474,35:1.6540 cup=0.035 meniscus=0.0002 box=0.076 n=128 dt=0.0010204 noise=2e-4 seconds=16 every=20 stop=0.13
+p28-8-5 tones=28.0:2.1474,35:2.0675 cup=0.035 meniscus=0.0002 box=0.076 n=128 dt=0.0010204 noise=2e-4 seconds=16 every=20 stop=0.13
+p28.25-6-4 tones=28.25:1.6392,35:1.6540 cup=0.035 meniscus=0.0002 box=0.076 n=128 dt=0.0010204 noise=2e-4 seconds=16 every=20 stop=0.13
+p28.25-6-5 tones=28.25:1.6392,35:2.0675 cup=0.035 meniscus=0.0002 box=0.076 n=128 dt=0.0010204 noise=2e-4 seconds=16 every=20 stop=0.13
+p28.25-7-4 tones=28.25:1.9124,35:1.6540 cup=0.035 meniscus=0.0002 box=0.076 n=128 dt=0.0010204 noise=2e-4 seconds=16 every=20 stop=0.13
+p28.25-7-5 tones=28.25:1.9124,35:2.0675 cup=0.035 meniscus=0.0002 box=0.076 n=128 dt=0.0010204 noise=2e-4 seconds=16 every=20 stop=0.13
+p28.25-8-4 tones=28.25:2.1856,35:1.6540 cup=0.035 meniscus=0.0002 box=0.076 n=128 dt=0.0010204 noise=2e-4 seconds=16 every=20 stop=0.13
+p28.25-8-5 tones=28.25:2.1856,35:2.0675 cup=0.035 meniscus=0.0002 box=0.076 n=128 dt=0.0010204 noise=2e-4 seconds=16 every=20 stop=0.13

@@ -1,0 +1,5 @@
+n7-30 sides=7 tones=30:0.8 meniscus=0.0004 cup=0.03633 box=0.09000 n=256 dt=0.00059524 noise=1e-6 seconds=3 every=20 shots=28 stop=9 threads=3
+n9-28.5 sides=9 tones=28.5:0.8 meniscus=0.0004 cup=0.03686 box=0.09000 n=256 dt=0.00062657 noise=1e-6 seconds=3 every=20 shots=28 stop=9 threads=3
+n8-52.25 sides=8 tones=52.25:0.8 meniscus=0.0004 cup=0.03665 box=0.09000 n=256 dt=0.00034176 noise=1e-6 seconds=3 every=20 shots=28 stop=9 threads=3
+n6-49.75 sides=6 tones=49.75:0.8 meniscus=0.0004 cup=0.03584 box=0.09000 n=256 dt=0.00035894 noise=1e-6 seconds=3 every=20 shots=28 stop=9 threads=3
+n4-47.25 sides=4 tones=47.25:0.8 meniscus=0.0004 cup=0.03335 box=0.10034 n=256 dt=0.00037793 noise=1e-6 seconds=3 every=20 shots=28 stop=9 threads=3

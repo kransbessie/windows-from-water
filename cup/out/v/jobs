@@ -1,0 +1,8 @@
+v5-20 sides=5 tones=20:0.8 meniscus=0.0004 cup=0.035 box=0.09 n=128 dt=0.00089286 noise=1e-6 seconds=4 every=20 shots=28 stop=9
+v10-20 sides=10 tones=20:0.8 meniscus=0.0004 cup=0.035 box=0.09 n=128 dt=0.00089286 noise=1e-6 seconds=4 every=20 shots=28 stop=9
+v5-30 sides=5 tones=30:0.8 meniscus=0.0004 cup=0.035 box=0.09 n=128 dt=0.00059524 noise=1e-6 seconds=4 every=20 shots=28 stop=9
+v10-30 sides=10 tones=30:0.8 meniscus=0.0004 cup=0.035 box=0.09 n=128 dt=0.00059524 noise=1e-6 seconds=4 every=20 shots=28 stop=9
+v5-40 sides=5 tones=40:0.8 meniscus=0.0004 cup=0.035 box=0.09 n=128 dt=0.00044643 noise=1e-6 seconds=4 every=20 shots=28 stop=9
+v10-40 sides=10 tones=40:0.8 meniscus=0.0004 cup=0.035 box=0.09 n=128 dt=0.00044643 noise=1e-6 seconds=4 every=20 shots=28 stop=9
+v5-60 sides=5 tones=60:0.8 meniscus=0.0004 cup=0.035 box=0.09 n=128 dt=0.00029762 noise=1e-6 seconds=4 every=20 shots=28 stop=9
+v10-60 sides=10 tones=60:0.8 meniscus=0.0004 cup=0.035 box=0.09 n=128 dt=0.00029762 noise=1e-6 seconds=4 every=20 shots=28 stop=9

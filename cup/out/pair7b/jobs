@@ -1,0 +1,6 @@
+pE128 sides=7 tones=14.5:0.793,32:0.800 meniscus=0.0004 cup=0.03632 box=0.09 n=128 dt=0.00044643 noise=1e-6 seconds=14 every=20 shots=320 stop=9 threads=2
+pE256 sides=7 tones=14.5:0.793,32:0.800 meniscus=0.0004 cup=0.03632 box=0.09 n=256 dt=0.00044643 noise=1e-6 seconds=9 every=20 shots=320 stop=9 threads=7
+pF128 sides=7 tones=14.5:0.606,32:0.800 meniscus=0.0004 cup=0.03632 box=0.09 n=128 dt=0.00044643 noise=1e-6 seconds=14 every=20 shots=320 stop=9 threads=2
+pG128 sides=7 tones=31:0.563,57:0.800 meniscus=0.0004 cup=0.03632 box=0.09 n=128 dt=0.00031328 noise=1e-6 seconds=14 every=20 shots=320 stop=9 threads=2
+pG256 sides=7 tones=31:0.563,57:0.800 meniscus=0.0004 cup=0.03632 box=0.09 n=256 dt=0.00031328 noise=1e-6 seconds=9 every=20 shots=320 stop=9 threads=7
+pH128 sides=7 tones=18:0.536,51:0.800 meniscus=0.0004 cup=0.03632 box=0.09 n=128 dt=0.00035014 noise=1e-6 seconds=14 every=20 shots=320 stop=9 threads=2

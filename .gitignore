@@ -1,0 +1,12 @@
+__pycache__/
+.build/
+*.exe
+!cup/cup.exe
+*.pdb
+cup/cup
+cup/out/**
+!cup/out/*/
+!cup/out/*/jobs*
+!cup/out/back/rim-mine.json
+!cup/out/back/rimchord-mine.json
+table/tones-*/

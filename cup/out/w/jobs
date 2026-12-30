@@ -1,0 +1,5 @@
+am1 tones=39.5:0.8,26.75:0.46 sides=5 meniscus=0.0004 cup=0.035 box=0.09 n=128 dt=0.00045208 noise=1e-6 seconds=3 every=20 shots=260 stop=9
+am2 tones=39.5:0.8,15.5:0.45 sides=5 meniscus=0.0004 cup=0.035 box=0.09 n=128 dt=0.00045208 noise=1e-6 seconds=3 every=20 shots=260 stop=9
+am3 tones=39.5:0.8,22.25:0.3 sides=5 meniscus=0.0004 cup=0.035 box=0.09 n=128 dt=0.00045208 noise=1e-6 seconds=3 every=20 shots=260 stop=9
+am4 tones=39.5:0.8,22.25:0.5 sides=5 meniscus=0.0004 cup=0.035 box=0.09 n=128 dt=0.00045208 noise=1e-6 seconds=3 every=20 shots=260 stop=9
+am5 tones=39.5:0.8,16.25:0.3 sides=5 meniscus=0.0004 cup=0.035 box=0.09 n=128 dt=0.00045208 noise=1e-6 seconds=3 every=20 shots=260 stop=9

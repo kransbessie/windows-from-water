@@ -1,0 +1,5 @@
+ra sides=0 rim=7:0.0004 tones=30:0.8 meniscus=0 cup=0.0376 box=0.09 n=128 dt=0.00059524 noise=1e-6 seconds=4 every=20 shots=28 stop=9
+rb sides=0 rim=7:0.0004,14:-0.0002,21:0.0003 tones=45:0.8 meniscus=0.0003 cup=0.0376 box=0.09 n=128 dt=0.00039683 noise=1e-6 seconds=4 every=20 shots=28 stop=9
+rc sides=0 rim=7:0.0001,14:-0.00005,21:0.000075 tones=45:0.8 meniscus=0.000075 cup=0.0376 box=0.09 n=256 threads=6 dt=0.00039683 noise=1e-7 seconds=3 every=20 shots=28 stop=9
+rd sides=0 rim=5:0.000075,10:0.000075,15:0.000075 tones=33:0.8 meniscus=-0.000075 cup=0.0376 box=0.09 n=256 threads=6 dt=0.00054113 noise=1e-7 seconds=3 every=20 shots=28 stop=9
+re sides=0 rim=5:0.000075,10:0.000075,15:0.000075 tones=33:0.8 meniscus=-0.000075 cup=0.0376 box=0.09 n=128 dt=0.00054113 noise=1e-7 seconds=6 every=20 shots=28 stop=9

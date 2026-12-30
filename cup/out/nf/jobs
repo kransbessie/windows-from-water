@@ -1,0 +1,16 @@
+n13-110 sides=13 tones=110:0.8 meniscus=0.0004 cup=0.03727 box=0.09000 n=256 dt=0.00016234 noise=1e-6 seconds=2 every=20 shots=28 stop=9 threads=3
+n13-85 sides=13 tones=85:0.8 meniscus=0.0004 cup=0.03727 box=0.09000 n=256 dt=0.00021008 noise=1e-6 seconds=2 every=20 shots=28 stop=9 threads=3
+n12-75 sides=12 tones=75:0.8 meniscus=0.0004 cup=0.03720 box=0.09000 n=256 dt=0.00023810 noise=1e-6 seconds=2 every=20 shots=28 stop=9 threads=3
+n11-65 sides=11 tones=65:0.8 meniscus=0.0004 cup=0.03712 box=0.09000 n=256 dt=0.00027473 noise=1e-6 seconds=2 every=20 shots=28 stop=9 threads=3
+n11-55 sides=11 tones=55:0.8 meniscus=0.0004 cup=0.03712 box=0.09000 n=256 dt=0.00032468 noise=1e-6 seconds=3 every=20 shots=28 stop=9 threads=3
+n13-55 sides=13 tones=55:0.8 meniscus=0.0004 cup=0.03727 box=0.09000 n=256 dt=0.00032468 noise=1e-6 seconds=3 every=20 shots=28 stop=9 threads=3
+n10-47.25 sides=10 tones=47.25:0.8 meniscus=0.0004 cup=0.03701 box=0.09000 n=256 dt=0.00037793 noise=1e-6 seconds=3 every=20 shots=28 stop=9 threads=3
+n9-45 sides=9 tones=45:0.8 meniscus=0.0004 cup=0.03686 box=0.09000 n=256 dt=0.00039683 noise=1e-6 seconds=3 every=20 shots=28 stop=9 threads=3
+n7-42.75 sides=7 tones=42.75:0.8 meniscus=0.0004 cup=0.03633 box=0.09000 n=256 dt=0.00041771 noise=1e-6 seconds=3 every=20 shots=28 stop=9 threads=3
+n8-38.5 sides=8 tones=38.5:0.8 meniscus=0.0004 cup=0.03665 box=0.09000 n=256 dt=0.00046382 noise=1e-6 seconds=3 every=20 shots=28 stop=9 threads=3
+n4-33.25 sides=4 tones=33.25:0.8 meniscus=0.0004 cup=0.03335 box=0.10034 n=256 dt=0.00053706 noise=1e-6 seconds=3 every=20 shots=28 stop=9 threads=3
+n3-28.5 sides=3 tones=28.5:0.8 meniscus=0.0004 cup=0.02926 box=0.12306 n=256 dt=0.00062657 noise=1e-6 seconds=3 every=20 shots=28 stop=9 threads=3
+n5-25.75 sides=5 tones=25.75:0.8 meniscus=0.0004 cup=0.03500 box=0.09252 n=256 dt=0.00069348 noise=1e-6 seconds=3 every=20 shots=28 stop=9 threads=3
+n6-24.5 sides=6 tones=24.5:0.8 meniscus=0.0004 cup=0.03584 box=0.09000 n=256 dt=0.00072886 noise=1e-6 seconds=3 every=20 shots=28 stop=9 threads=3
+n7-20 sides=7 tones=20:0.8 meniscus=0.0004 cup=0.03633 box=0.09000 n=256 dt=0.00089286 noise=1e-6 seconds=3 every=20 shots=28 stop=9 threads=3
+n13-20 sides=13 tones=20:0.8 meniscus=0.0004 cup=0.03727 box=0.09000 n=256 dt=0.00089286 noise=1e-6 seconds=3 every=20 shots=28 stop=9 threads=3
